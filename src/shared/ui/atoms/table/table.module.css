@@ -1,0 +1,18 @@
+.cell {
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(0 0 0 / 0.08);
+}
+
+.headCell {
+  padding: 0.5rem 0.75rem;
+  font-family: var(--font-nav);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  text-align: left;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  border-bottom: 2px solid rgba(0 0 0 / 0.1);
+}

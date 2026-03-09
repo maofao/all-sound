@@ -1,0 +1,15 @@
+.root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 6rem;
+  padding: 1.5rem;
+  background: rgba(0 0 0 / 0.04);
+  border: 1px dashed rgba(0 0 0 / 0.12);
+  border-radius: 8px;
+}
+
+.label {
+  font-size: 0.875rem;
+  color: #888;
+}

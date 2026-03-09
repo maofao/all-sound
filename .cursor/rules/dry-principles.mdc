@@ -1,0 +1,54 @@
+---
+description:
+globs:
+alwaysApply: true
+---
+
+---
+
+description: Применение принципов DRY (Don't Repeat Yourself) в коде
+globs: \*_/_
+
+---
+
+<version>1.0.0</version>
+
+# DRY Principles
+
+## Правила
+
+- при выполнении задач всегда ознакамливаемся с модулем и используемыми компонентами
+- Избегайте дублирования кода
+- Создавайте переиспользуемые компоненты и функции
+- Используйте абстракции для общих паттернов
+- Рефакторите дублирующийся код в общие модули
+- не пользуйся коментариями
+- при наименовании файлов пользуемся kebab-case
+
+## Примеры
+
+```typescript
+// Плохо
+function calculateAreaOfCircle(radius: number) {
+  return Math.PI * radius * radius;
+}
+
+function calculateVolumeOfSphere(radius: number) {
+  return (4 / 3) * Math.PI * radius * radius * radius;
+}
+
+// Хорошо
+function calculateCircleArea(radius: number) {
+  return Math.PI * Math.pow(radius, 2);
+}
+
+function calculateSphereVolume(radius: number) {
+  return (4 / 3) * Math.PI * Math.pow(radius, 3);
+}
+```
+
+## Рекомендации
+
+- Используйте утилитарные функции для общих операций
+- Создавайте компоненты высшего порядка (HOC) для повторяющейся логики
+- Применяйте принципы SOLID для создания гибкого и поддерживаемого кода

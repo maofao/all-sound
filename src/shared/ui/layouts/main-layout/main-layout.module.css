@@ -1,0 +1,34 @@
+.root {
+  min-height: calc(100vh - var(--header-height));
+  padding: 2rem;
+  background-color: #f5f0e8;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.section {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.single {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.column {
+  min-width: 0;
+  flex: 1;
+}
+
+.missing {
+  font-size: 0.875rem;
+  color: #999;
+}

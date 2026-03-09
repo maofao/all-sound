@@ -1,0 +1,16 @@
+.wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  border: 1px solid rgba(0 0 0 / 0.08);
+  background: #fff;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.row:hover {
+  background: rgba(0 0 0 / 0.02);
+}

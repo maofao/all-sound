@@ -1,0 +1,6 @@
+.wrapper {
+  width: 100%;
+  background: var(--color-primary-bg);
+  padding: 1rem 1.5rem;
+  border-radius: 12px;
+}

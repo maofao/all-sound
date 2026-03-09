@@ -1,0 +1,46 @@
+.link {
+  position: relative;
+  padding: 0.35rem 0.6rem;
+  font-family: var(--font-nav);
+  font-size: clamp(0.8125rem, 1.5vw, 0.9375rem);
+  font-weight: 300;
+  color: var(--color-primary-text);
+  border-radius: 6px;
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background: currentColor;
+  box-shadow: 0 0 12px currentColor;
+  transform: translateX(-50%);
+  transition: width 0.25s ease, box-shadow 0.25s ease;
+}
+
+.link:hover {
+  transform: translateY(-1px);
+}
+
+.link:hover::after {
+  width: 80%;
+  box-shadow: 0 0 16px currentColor, 0 0 24px rgba(255 255 255 / 0.3);
+}
+
+.link:focus-visible {
+  outline: 2px solid var(--color-primary-text);
+  outline-offset: 2px;
+}
+
+.link[aria-current="page"]::after {
+  width: 80%;
+  box-shadow: 0 0 12px currentColor;
+}
+
+.link[aria-current="page"]:hover::after {
+  box-shadow: 0 0 16px currentColor, 0 0 24px rgba(255 255 255 / 0.3);
+}

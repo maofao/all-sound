@@ -1,0 +1,125 @@
+{
+  "Header": {
+    "nav": {
+      "home": "Home",
+      "artists": "Artists",
+      "bible": "Bible",
+      "review": "Review",
+      "balling": "Balling",
+      "profile": "Profile"
+    }
+  },
+  "Footer": {
+    "brand": "Allsound",
+    "navTitle": "Navigation",
+    "infoTitle": "Info",
+    "legalTitle": "Legal",
+    "nav": {
+      "home": "Home",
+      "artists": "Artists",
+      "review": "Review"
+    },
+    "links": {
+      "about": "About",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "privacy": "Privacy",
+      "terms": "Terms of use"
+    },
+    "copyright": "© Allsound. Mock footer."
+  },
+  "HomePage": {
+    "title": "Hello world"
+  },
+  "MainPage": {
+    "title": "What was today",
+    "cta": "Next",
+    "heroText": "A short overview of the day's events and releases: new singles, podcasts, studio sessions and tour announcements. Stay tuned for updates.",
+    "cardTitle": "Kanye West and the Lost Pass",
+    "cardDescription": "At an airport security check, Kanye once insisted his boarding pass was «art» and refused to show it. He was let through after a 20-minute debate about whether minimalism applies to travel documents.",
+    "cardCta": "Read more"
+  },
+  "Leaderboard": {
+    "title": "Leaderboard"
+  },
+  "LatestChanges": {
+    "title": "New on Allsound",
+    "ariaLabel": "Carousel: new on Allsound"
+  },
+  "TodaySection": {
+    "title": "What was today",
+    "body": "A short overview of the day's events and releases: new singles, podcasts, studio sessions and tour announcements.",
+    "caption": "Cover of the day"
+  },
+  "PopularArtists": {
+    "title": "Popular artists of the week",
+    "seeAll": "See all"
+  },
+  "SearchBar": {
+    "placeholder": "Search…",
+    "ariaLabel": "Search",
+    "clearLabel": "Clear"
+  },
+  "ArtistPage": {
+    "placeholder": "Artist"
+  },
+  "ArtistsPage": {
+    "placeholder": "Artists"
+  },
+  "Filters": {
+    "title": "Filters",
+    "ariaLabel": "Filter options",
+    "genre": "Genre",
+    "genreHipHop": "Hip-Hop",
+    "genreRnB": "R&B",
+    "genrePop": "Pop",
+    "genreRock": "Rock",
+    "genreElectronic": "Electronic",
+    "genreJazz": "Jazz",
+    "genreSoul": "Soul",
+    "genreFunk": "Funk",
+    "genreIndie": "Indie",
+    "genreMetal": "Metal",
+    "genrePunk": "Punk",
+    "genreFolk": "Folk",
+    "genreClassical": "Classical",
+    "genreReggae": "Reggae",
+    "genreLatin": "Latin",
+    "genreCountry": "Country",
+    "genreBlues": "Blues",
+    "genreAmbient": "Ambient",
+    "genreHouse": "House",
+    "genreTechno": "Techno",
+    "genreDrumAndBass": "Drum & Bass",
+    "period": "Period",
+    "periodOlder": "Before 1950s",
+    "period50s": "1950s",
+    "period60s": "1960s",
+    "period70s": "1970s",
+    "period80s": "1980s",
+    "period90s": "1990s",
+    "period2000s": "2000s",
+    "period2010s": "2010s",
+    "period2020s": "2020s",
+    "country": "Country",
+    "countryUs": "USA",
+    "countryUk": "UK",
+    "countryFr": "France",
+    "countryDe": "Germany",
+    "countryRu": "Russia",
+    "countryJp": "Japan",
+    "countryBr": "Brazil",
+    "countryKr": "South Korea",
+    "coast": "Coast / Region",
+    "coastEast": "East Coast",
+    "coastWest": "West Coast",
+    "coastSouth": "South",
+    "coastMidwest": "Midwest",
+    "coastOther": "Other"
+  },
+  "NotFoundPage": {
+    "displayLine1": "404",
+    "displayLine2": "PAGE NOT FOUND",
+    "backHome": "Back to home"
+  }
+}

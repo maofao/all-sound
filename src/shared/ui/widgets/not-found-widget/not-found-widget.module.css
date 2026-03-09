@@ -1,0 +1,23 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  min-height: calc(100vh - var(--header-height));
+  padding: 2rem;
+}
+
+.backLink {
+  font-family: var(--font-nav);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--color-primary-bg);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  transition: opacity 0.15s;
+}
+
+.backLink:hover {
+  opacity: 0.8;
+}

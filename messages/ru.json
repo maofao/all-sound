@@ -1,0 +1,125 @@
+{
+  "Header": {
+    "nav": {
+      "home": "Главная",
+      "artists": "Артисты",
+      "bible": "Библия",
+      "review": "Ревью",
+      "balling": "Balling",
+      "profile": "Профиль"
+    }
+  },
+  "Footer": {
+    "brand": "Allsound",
+    "navTitle": "Навигация",
+    "infoTitle": "Информация",
+    "legalTitle": "Правовое",
+    "nav": {
+      "home": "Главная",
+      "artists": "Артисты",
+      "review": "Ревью"
+    },
+    "links": {
+      "about": "О проекте",
+      "contact": "Контакты",
+      "faq": "Вопросы и ответы",
+      "privacy": "Конфиденциальность",
+      "terms": "Условия использования"
+    },
+    "copyright": "© Allsound. Мок-футер."
+  },
+  "HomePage": {
+    "title": "Привет, мир"
+  },
+  "MainPage": {
+    "title": "Что было сегодня",
+    "cta": "Далее",
+    "heroText": "Краткий обзор событий и релизов за день: новые синглы, подкасты, студийные сессии и анонсы туров. Следите за обновлениями.",
+    "cardTitle": "Канье Уэст и пропавший посадочный",
+    "cardDescription": "На досмотре в аэропорту Канье однажды заявил, что его посадочный талон — это «искусство», и показывать его отказывался. Пройти ему дали только после 20 минут спора о том, применим ли минимализм к travel-документам.",
+    "cardCta": "Подробнее"
+  },
+  "Leaderboard": {
+    "title": "Таблица лидеров"
+  },
+  "LatestChanges": {
+    "title": "Новое на Allsound",
+    "ariaLabel": "Карусель: новое на Allsound"
+  },
+  "TodaySection": {
+    "title": "Что было сегодня",
+    "body": "Краткий обзор событий и релизов за день: новые синглы, подкасты, студийные сессии и анонсы туров.",
+    "caption": "Обложка дня"
+  },
+  "PopularArtists": {
+    "title": "Популярные артисты недели",
+    "seeAll": "Смотреть всех"
+  },
+  "SearchBar": {
+    "placeholder": "Поиск…",
+    "ariaLabel": "Поиск",
+    "clearLabel": "Очистить"
+  },
+  "ArtistPage": {
+    "placeholder": "Артист"
+  },
+  "ArtistsPage": {
+    "placeholder": "Артисты"
+  },
+  "Filters": {
+    "title": "Фильтры",
+    "ariaLabel": "Параметры фильтра",
+    "genre": "Жанр",
+    "genreHipHop": "Хип-хоп",
+    "genreRnB": "R&B",
+    "genrePop": "Поп",
+    "genreRock": "Рок",
+    "genreElectronic": "Электронная",
+    "genreJazz": "Джаз",
+    "genreSoul": "Соул",
+    "genreFunk": "Фанк",
+    "genreIndie": "Инди",
+    "genreMetal": "Метал",
+    "genrePunk": "Панк",
+    "genreFolk": "Фолк",
+    "genreClassical": "Классика",
+    "genreReggae": "Регги",
+    "genreLatin": "Латино",
+    "genreCountry": "Кантри",
+    "genreBlues": "Блюз",
+    "genreAmbient": "Эмбиент",
+    "genreHouse": "Хаус",
+    "genreTechno": "Техно",
+    "genreDrumAndBass": "Drum & Bass",
+    "period": "Период",
+    "periodOlder": "До 1950-х",
+    "period50s": "1950-е",
+    "period60s": "1960-е",
+    "period70s": "1970-е",
+    "period80s": "1980-е",
+    "period90s": "1990-е",
+    "period2000s": "2000-е",
+    "period2010s": "2010-е",
+    "period2020s": "2020-е",
+    "country": "Страна",
+    "countryUs": "США",
+    "countryUk": "Великобритания",
+    "countryFr": "Франция",
+    "countryDe": "Германия",
+    "countryRu": "Россия",
+    "countryJp": "Япония",
+    "countryBr": "Бразилия",
+    "countryKr": "Южная Корея",
+    "coast": "Побережье / регион",
+    "coastEast": "Восточное побережье",
+    "coastWest": "Западное побережье",
+    "coastSouth": "Юг",
+    "coastMidwest": "Средний Запад",
+    "coastOther": "Другое"
+  },
+  "NotFoundPage": {
+    "displayLine1": "404",
+    "displayLine2": "СТРАНИЦА НЕ НАЙДЕНА",
+    "backHome": "На главную"
+  }
+}

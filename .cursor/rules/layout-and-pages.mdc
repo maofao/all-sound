@@ -1,0 +1,12 @@
+---
+description: Layout and pages — сброс в globals, стили страницы в её модуле
+globs: "**/app/**/*.tsx,**/shared/ui/styles/*.css"
+alwaysApply: false
+---
+
+# Layout and pages
+
+- В globals.css только базовый сброс (*, html, body, a). Без токенов и фонов.
+- Фон и стили страницы — в её CSS-модуле (например .root в main.module.css).
+- В app: корневой layout; под ним [locale]/layout (провайдер i18n); страница и модуль — в группе [locale]/(main).
+- Имена файлов — kebab-case. Без комментариев в коде.
